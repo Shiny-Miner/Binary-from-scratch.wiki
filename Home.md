@@ -3,14 +3,14 @@
 
 **$${\color{orange}Select \space a \space category \space to \space view:}$$**
 * [ASM](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Assembly-(ASM)-Indice)
-* New Research
-* C injections
-* UI
-* Battle Engine 
-* Map
-* Script 
-* Misc: HMA
-* Misc: Small hacks(hex)
-* Discord rom hacking servers
-* Old Pokecommunity indice
+* [New Research]()
+* [C injections]()
+* [UI]()
+* [Battle Engine]() 
+* [Map]()
+* [Script]() 
+* [Misc: HMA]()
+* [Misc: Small hacks(hex)]()
+* [Discord rom hacking servers]()
+* [Old Pokecommunity indice]()
 

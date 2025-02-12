@@ -3,7 +3,7 @@
 
 **$${\color{orange}Select \space a \space category \space to \space view:}$$**
 * [ASM](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Assembly-(ASM)-Indice)
-* [New Research]()
+* [New Research](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/New-researches)
 * [C injections]()
 * [UI]()
 * [Battle Engine]() 

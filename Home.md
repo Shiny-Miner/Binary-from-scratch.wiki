@@ -1,3 +1,3 @@
 # $${\color{lightgreen}Binary \space Forums!}$$
-$${\color{lightblue}As \space sharing \space resources \space to \space Pokecommunity \space and 
+$${\color{lightblue}As \space sharing \space resources \space to \space Pokecommunity \space \nand 
 \space helping \space there \space has \space become \space much \space lesser \space by \space us. \space We've started sharing all our resources on Discord. But, still it's not easy to find them in an organised form in discord so we've started a new wiki like forums to make it all organized!```}$$

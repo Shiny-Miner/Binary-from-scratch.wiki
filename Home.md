@@ -11,4 +11,6 @@
 * Script 
 * Misc: HMA
 * Misc: Small hacks(hex)
+* Discord rom hacking servers
+* Old Pokecommunity indice
 

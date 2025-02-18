@@ -16,4 +16,4 @@
 | [Party stats recalc](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Party-Stats-Recalc) | Allows you to recalculate entire party pokemon stats | Defa |
 | [Gender change ASM](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Gender-change) | Change the player gender in overworld. | Arnie |
 | [Get object event coordinates](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Get-Coordinates-of-obj-events) | --Same as topic-- | Defa |
-| [Give EGG ASM](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Give-Egg-ASM) | --Same as topic-- | Defa |
+| [Give EGG with var 800D ASM](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Give-Egg-ASM) | --Same as topic-- | Defa |

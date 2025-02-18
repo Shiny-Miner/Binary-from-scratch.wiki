@@ -1,7 +1,7 @@
 # $${\color{red}ASM}$$
 **$${\color{violet}Click \space the \space Topic \space name \space to \space view \space it.}$$** 
 
-| Topic | Description | By |
+| Topic | Description | From |
 | --- | --- | --- |
 | [Ability Slot Determination](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Ability-slot-determination) | Returns Party Pokemon's ability slot | Defa |
 | [Naming player in OW](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Naming-Player-in-OW) | Continue the script after calling player naming | Sylinuser |
@@ -13,3 +13,4 @@
 | [Mimic Battles](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Mimic-battles) | NPCS that can have same pokemon as trainer. | Ashingda |
 | [Auto-run](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Enable-auto-run-by-L-button) | Enable Auto run feature in your rom hacks! | Zake |
 | [Enhanced givepokemon](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Enhanced-GivePokemon) | Uses tempvars to givepokemon command | Arnie |
+| [Party stats recalc](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Party-Stats-Recalc) | Allows you to recalculate entire party pokemon stats | Defa |

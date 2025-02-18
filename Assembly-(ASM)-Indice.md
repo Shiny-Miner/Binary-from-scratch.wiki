@@ -3,4 +3,4 @@
 
 | Topic | Description | By |
 | --- | --- | --- |
-| Ability Slot Determination | Returns Party Pokemon's ability slot | Defa |
+| [Ability Slot Determination](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Ability-slot-determination) | Returns Party Pokemon's ability slot | Defa |

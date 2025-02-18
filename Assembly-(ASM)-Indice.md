@@ -23,5 +23,6 @@
 | [Daycare can store more than 1 egg](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Stack-daycare-eggs) | This will allow your daycare to hold more than 1 egg at a time. | Defa |
 | [Store current map and map bank in a var](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Store-current-map-and-map-bank-in-a-var) | Stores current map bank no. and map no. in a variable. | Defa |
 | [Different map based routlines](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Various-map-based-routlines) | Misc routline based on maps for heavy use! | Defa |
+| [Wild encounter tables via floor scripts](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Wild-encounter-tables-via-floor-scripts) |--Same as Topic-- | Defa |
 
 

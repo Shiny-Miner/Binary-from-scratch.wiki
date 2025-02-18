@@ -1,12 +1,13 @@
 This asm should allow you to change gender throughout the course of gameplay.
 
 store in free space and call using callasm <offset+1>
-```push {r4-r5, lr}
+``
+push {r4-r5, lr}
 ldr r4, =(0x0300500C) @gSaveBlock2ptr
 ldr r4, [r4]
 mov r5, #0 @set to male, change to 1 for female
 strb r5, [r4, #8] @PLAYERGENDER
-pop {r4-r5, pc}```
+pop {r4-r5, pc}``
 
 
 On a technical level you can select a value as high as 5, however slots 2 through 5 are used for things such as maintaining compatibility with other games during link battles, and the Old man catching tutorial.

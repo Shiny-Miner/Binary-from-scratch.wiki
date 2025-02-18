@@ -21,4 +21,6 @@
 | [Money via var](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Money-Via-Variable) | --Same as topic-- | Arnie |
 | [Using fly anywhere, even as item](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Item-for-fly-usage-and-more) | This enables usage of fly via callasm (opens flying menu) | Zake |
 | [Daycare can store more than 1 egg](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Stack-daycare-eggs) | This will allow your daycare to hold more than 1 egg at a time. | Defa |
+| [Store current map and map bank in a var](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Store-current-map-and-map-bank-in-a-var) | Stores current map bank no. and map no. in a variable. | Defa |
+
 

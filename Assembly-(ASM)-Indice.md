@@ -11,3 +11,4 @@
 | [Debug Dex asm](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Debug-Dex) | Debugs dex making easy to check Pokedex related things | Zake |
 | [Debug Fly ASM](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Debug-Fly) | Makes all fly spots visited and flyable. | Zake |
 | [Mimic Battles](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Mimic-battles) | NPCS that can have same pokemon as trainer. | Ashingda |
+| [Auto-run](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Enable-auto-run-by-L-button) | Enable Auto run feature in your rom hacks! | Zake |

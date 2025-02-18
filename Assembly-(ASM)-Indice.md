@@ -6,3 +6,4 @@
 | [Ability Slot Determination](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Ability-slot-determination) | Returns Party Pokemon's ability slot | Defa |
 | [Naming player in OW](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Naming-Player-in-OW) | Continue the script after calling player naming | Sylinuser |
 | [Change Rival Nickname](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Change-Rival-Nickname) | Give Rival a nickname | Arnie |
+| [Check whether mon is shiny](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Check-whether-mon-is-shiny) | Checks if Player has a shiny mon or not | Defa |

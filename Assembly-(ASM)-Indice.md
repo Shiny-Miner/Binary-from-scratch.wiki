@@ -12,17 +12,17 @@
 | [Debug Fly ASM](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Debug-Fly) | Makes all fly spots visited and flyable. | Zake |
 | [Mimic Battles](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Mimic-battles) | NPCS that can have same pokemon as trainer. | Ashingda |
 | [Auto-run](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Enable-auto-run-by-L-button) | Enable Auto run feature in your rom hacks! | Zake |
-| [Enhanced givepokemon](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Enhanced-GivePokemon) | Uses tempvars to givepokemon command | Arnie |
+| [Enhanced givepokemon](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Enhanced-GivePokemon) | Uses tempvars to givepokemon command | Defa |
 | [Party stats recalc](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Party-Stats-Recalc) | Allows you to recalculate entire party pokemon stats | Defa |
-| [Gender change ASM](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Gender-change) | Change the player gender in overworld. | Arnie |
+| [Gender change ASM](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Gender-change) | Change the player gender in overworld. | Defa |
 | [Get object event coordinates](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Get-Coordinates-of-obj-events) | --Same as topic-- | Defa |
 | [Give EGG with var 800D ASM](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Give-Egg-with-0x800D-var-ASM) | --Same as topic-- | Defa |
 | [Frozen effect on random party mon](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Frozen-effect-on-random-pokemon) | Can be used in some snow caves like icefall cave. | Defa |
-| [Money via var](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Money-Via-Variable) | --Same as topic-- | Arnie |
+| [Money via var](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Money-Via-Variable) | --Same as topic-- | Defa |
 | [Using fly anywhere, even as item](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Item-for-fly-usage-and-more) | This enables usage of fly via callasm (opens flying menu) | Zake |
 | [Daycare can store more than 1 egg](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Stack-daycare-eggs) | This will allow your daycare to hold more than 1 egg at a time. | Defa |
 | [Store current map and map bank in a var](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Store-current-map-and-map-bank-in-a-var) | Stores current map bank no. and map no. in a variable. | Defa |
 | [Different map based routlines](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Various-map-based-routlines) | Misc routline based on maps for heavy use! | Defa |
 | [Wild encounter tables via floor scripts](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Wild-encounter-tables-via-floor-scripts) |--Same as Topic-- | Defa |
-| [Count no of basdges using a var](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Count-Number-of-Badges-Earned-in-Var_Result-(FireRed)) |--Same as topic| Arnie |
+| [Count no of basdges using a var](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Count-Number-of-Badges-Earned-in-Var_Result-(FireRed)) |--Same as topic| Defa |
 

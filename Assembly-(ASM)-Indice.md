@@ -17,7 +17,7 @@
 | [Gender change ASM](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Gender-change) | Change the player gender in overworld. | Arnie |
 | [Get object event coordinates](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Get-Coordinates-of-obj-events) | --Same as topic-- | Defa |
 | [Give EGG with var 800D ASM](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Give-Egg-with-0x800D-var-ASM) | --Same as topic-- | Defa |
-\ [Frozen effect on random party mon](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Frozen-effect-on-random-pokemon) | Can be used in some snow caves like icefall cave. | Defa |
+| [Frozen effect on random party mon](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Frozen-effect-on-random-pokemon) | Can be used in some snow caves like icefall cave. | Defa |
 | [Money via var](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Money-Via-Variable) | --Same as topic-- | Arnie |
 | [Using fly anywhere, even as item](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Item-for-fly-usage-and-more) | This enables usage of fly via callasm (opens flying menu) | Zake |
 | [Daycare can store more than 1 egg](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Stack-daycare-eggs) | This will allow your daycare to hold more than 1 egg at a time. | Defa |

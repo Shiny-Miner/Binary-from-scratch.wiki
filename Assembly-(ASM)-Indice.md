@@ -1,5 +1,5 @@
 # $${\color{red}ASM}$$
-**$${\color{violet}Select \space the \space creator \space name \space (from):}$$** 
+**$${\color{violet}Click \space the \space Topic \space name \space to \space view \space it.}$$** 
 
 | Topic | Description | By |
 | --- | --- | --- |

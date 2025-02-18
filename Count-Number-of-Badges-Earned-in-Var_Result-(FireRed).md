@@ -1,5 +1,5 @@
-CountBadgesForOverworldWhiteOutLossCalculationVarResult:
-```    push  {r3-r7, lr}
+```CountBadgesForOverworldWhiteOutLossCalculationVarResult:
+    push  {r3-r7, lr}
     mov   r4, #0
     lsl   r5, r4, #0
     ldr   r6, [pc, <sWhiteOutMoneyLossBadgeFlagIDs>]  @ = 0x0826D29E

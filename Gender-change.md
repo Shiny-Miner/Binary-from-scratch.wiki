@@ -1,7 +1,7 @@
 This asm should allow you to change gender throughout the course of gameplay.
 
 store in free space and call using callasm <offset+1>
---------------------------------------------------------
+
 push {r4-r5, lr}
 ldr r4, =(0x0300500C) @gSaveBlock2ptr
 ldr r4, [r4]

@@ -24,5 +24,5 @@
 | [Store current map and map bank in a var](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Store-current-map-and-map-bank-in-a-var) | Stores current map bank no. and map no. in a variable. | Defa |
 | [Different map based routlines](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Various-map-based-routlines) | Misc routline based on maps for heavy use! | Defa |
 | [Wild encounter tables via floor scripts](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Wild-encounter-tables-via-floor-scripts) |--Same as Topic-- | Defa |
-
+| [Count no of basdges using a var](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Count-Number-of-Badges-Earned-in-Var_Result-(FireRed)) |--Same as topic| Arnie |
 

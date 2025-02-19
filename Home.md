@@ -4,7 +4,7 @@
 **$${\color{orange}Select \space a \space category \space to \space view:}$$**
 * [ASM](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Assembly-(ASM)-Indice)
 * [New Research](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/New-researches)
-* [C injections](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/C-injections-Programming)
+* [C injections](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/C-injections-or-Programming)
 * [Misc: Small hacks(hex)](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Misc-Finds)
 * [Discord rom hacking servers](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Discord-Rom-hacking-servers)
 * [Old Pokecommunity indice]()

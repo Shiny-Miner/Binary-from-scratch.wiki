@@ -2,8 +2,8 @@
 | --- | --- | ---|
 | ShowPokepic boxes removed (safe) | Zake, Shiny Miner | Removes the boxes from save pokepic command, other multichoices work fine. |
 | Remove overwrite save (extra warning) while saving | Yave Yu | Much has been said now lmao |
-
-
+| Continue screen icons | Blurose, Vent | Shows party pokemon icons in continue screen/Main menu |
+| Select in party menu moves pokemon | Vent, Deokishisu, Shiny Miner | It does work really well. |
 
 
 # Start
@@ -18,4 +18,27 @@ Nothing more to say! Save and test!
 At offset 0x06F874 put 56
 Thats it!
 
+# Icons on continue screen , it was a C injection, these offsets are found out by hex maniac advance using reverse engineering by Vent 
+```
+00C781: B5 00 06 02 0E 05 48 to 49 08 47 YY+1 YY YY 08
+00CCCA: 60 20 06 E0 C0 22 D2 01 80 to 80 20 06 E0 80 22 12 02 A0
+#MoveWindowByMenuTypeAndCursorPos(coordinates)
+06E2F4: 00 B5 to 70 47
+#IsMysteryGiftEnabled
+234624: 0A 0F 01 00 00 03 0D 18 02 0F F1 00 to 0E 0F 01 00 00 03 11 18 02 0F 51 01
+#sWindowTemplate(Size)
+XXXXXX: F0 B5 4A 4B 89 B0 00 F0 B1 F8 80 21 48 4C 00 20 09 02 00 F0 AC F8 80 21 4A 20 49 01 00 F0 A7 F8 10 21 48 20 00 F0 A3 F8 42 4B 00 27 1E 00 05 93 64 25 7D 43 40 4B ED 18 06 93 40 4B 00 22 0B 21 28 00 07 93 00 F0 92 F8 00 22 04 04 11 00 28 00 07 9B 24 0C 00 F0 8A F8 00 2C 1F D0 00 25 00 04 00 0C 38 23 70 22 36 49 01 90 02 95 20 00 00 95 34 4C 00 F0 7C F8 44 23 43 43 33 4A D0 18 0C 22 43 79 93 43 02 00 04 21 43 71 38 3 2 93 79 8B 43 93 71 05 62 33 88 83 84 73 88 C3 84 01 37 04 36 06 2F C5 D1 00 26 64 25 75 43 06 9B ED 18 00 22 0B 21 28 00 21 4F 00 F0 5B F8 00 22 04 04 1 1 00 28 00 24 0C 00 F0 54 F8 00 2C 26 D0 00 25 00 04 00 0C 38 23 70 22 1A 49 01 90 02 95 20 00 00 95 18 4C 00 F0 44 F8 44 23 43 43 17 4A 0C 21 D0 18 02 00 04 24 43 79 8B 43 43 71 38 32 93 79 A3 43 93 71 05 9B 05 62 1B 88 83 84 05 9B 5B 88 C3 84 08 23 42 78 8A 43 13 43 43 70 05 9B 01 36 04 33 05 93 06 2E BF D1 09 B0 F0 BD C0 46 69 72 09 08 F1 0A 00 08 ZZ ZZ ZZ 08 84 42 02 02 D5 FA 03 08 79 73 09 08 05 70 09 08 3C 06 02 02
+#routine 1
+YYYYYY: 05 4B DB 79 10 B5 7F 2B 04 D8 04 4B 00 F0 08 
+F8 FF F7 50 FF 10 BD C0 46 B8 7A 03 02 A1 C7 00 08 18 47 20 47 38 47 C0 46
+#routine 2
+ZZZZZZ: 28 00 6A 00 48 00 6A 00 68 00 6A 00 88 00 6A 00 A8 00 6A 00 C8 00 6A 00 0A 0B 0C 0D 0E 0F
+```
+Thats it!
 
+# Select Moves Pokémon in Pokemon Party Screen
+Credits: Vent (repository), ShinyHunter (Code fixes), Deokishisu (Original Code).
+```
+11FB28:00 B5 02 4B 00 F0 01 F8 00 BD 18 47 XX+1 XX XX 08
+XXXXXX:F0 B5 C6 46 43 4B DB 79 05 00 00 B5 7F 2B 02 D9 80 BC B8 46 F0 BD 40 4B 00 F0 9A F8 01 28 F7 D0 02 23 3E 4E F1 7A 99 43 08 39 4B 42 59 41 3C 4F 71 18 3B 8E 09 31 0C 00 40 2B 4C D0 23 D8 02 22 90 46 10 2B 04 D0 20 2B 22 D1 02 23 5B 42 98 46 FB 8D 1A 07 43 D4 5B 07 24 D4 43 46 00 2B 52 D1 FA 8D D3 07 03 D5 00 23 E3 56 07 2B 05 D0 03 23 13 40 01 2B 41 D0 02 2B CA D1 21 00 28 00 29 4B 00 F0 66 F8 C4 E7 80 2B 02 D1 01 23 98 46 DF E7 25 4B 00 F0 5D F8 01 28 1D D0 02 28 F5 D0 00 23 98 46 D5 E7 21 4B 00 F0 53 F8 01 28 D5 D9 33 7A 1B 07 14 D1 00 23 E3 56 07 2B 10 D0 F3 7A 08 2B 1B D0 01 21 1A 4B 1B 48 00 F0 42 F8 28 00 1A 4B 00 F0 3E F8 9C E7 01 23 5B 42 98 46 B8 E7 17 4B 1B 68 1B 7A DB 07 00 D4 92 E7 05 20 14 4B 00 F0 2F F8 14 4B 00 F0 2C F8 8A E7 21 00 28 00 12 4B 00 F0 26 F8 84 E7 41 46 20 00 10 4B 00 F0 20 F8 7E E7 C0 46 B8 7A 03 02 49 F7 0B 08 A0 B0 03 02 F0 30 00 03 89 FD 11 08 6D F6 0B 08 3D 0C 04 08 1D 74 07 08 01 2E 12 08 09 75 07 08 9C B0 03 02 CD 22 07 08 59 42 12 08 C5 FB 11 08 95 FF 11 08 18 47 C0 46
+```

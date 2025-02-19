@@ -26,3 +26,4 @@
 | [Wild encounter tables via floor scripts](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Wild-encounter-tables-via-floor-scripts) |--Same as Topic-- | Defa |
 | [Count no of basdges using a var](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Count-Number-of-Badges-Earned-in-Var_Result-(FireRed)) |--Same as topic| Defa |
 | [Basic nature change mint](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Basic-nature-mint) |--Same as Topic-- | Defa |
+|  | disable the center bar that shows the Pokémon when accessing the flight menu. | Defa |

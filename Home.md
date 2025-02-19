@@ -5,7 +5,7 @@
 * [ASM](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Assembly-(ASM)-Indice)
 * [New Research](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/New-researches)
 * [C injections](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/C-injections-Programming)
-* [Misc: Small hacks(hex)]()
+* [Misc: Small hacks(hex)](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Misc-Finds)
 * [Discord rom hacking servers](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Discord-Rom-hacking-servers)
 * [Old Pokecommunity indice]()
 

@@ -8,6 +8,6 @@
 * [UI]()
 * [Battle Engine]() 
 * [Misc: Small hacks(hex)]()
-* [Discord rom hacking servers]()
+* [Discord rom hacking servers](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Discord-Rom-hacking-servers)
 * [Old Pokecommunity indice]()
 

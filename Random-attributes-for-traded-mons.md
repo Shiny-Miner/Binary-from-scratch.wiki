@@ -1,5 +1,6 @@
 Go to offset 053B92, select up to the byte at 053BD9 (or in the "Length" textbox at bottom left corner of HMA window type "48"), select all the Thumb code, delete it and put this:
-```    mov   r8, r5
+```    
+    mov   r8, r5
     ldr   r3, Random
     bl    linker
     lsl   r0, r0, #16

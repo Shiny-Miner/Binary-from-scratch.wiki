@@ -27,3 +27,5 @@
 | [Count no of basdges using a var](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Count-Number-of-Badges-Earned-in-Var_Result-(FireRed)) |--Same as topic| Defa |
 | [Basic nature change mint](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Basic-nature-mint) |--Same as Topic-- | Defa |
 | [Flight animation removal](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Flight-animation-removal) | disable the center bar that shows the Pokémon when accessing the flight menu. | Defa |
+| [Random attributes for traded mons](https://github.com/Shiny-Miner/Binary-from-scratch/wiki/Random-attributes-for-traded-mons) | Traded pokemon will have randomised nature, Ev,Iv based on this. | Defa |
+
